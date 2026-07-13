@@ -27,7 +27,7 @@ The project was developed from scratch, including mechanical design, electronics
 
 ## Controller
 
-- Arduino Mega 2560
+- Arduino Mega 2560 pro
 
 ## Sensors
 
