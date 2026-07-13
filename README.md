@@ -8,6 +8,10 @@ The project was developed from scratch, including mechanical design, electronics
 
 ---
 
+## Gallery
+| ![](Images/robot.jpg) |
+
+
 # Features
 
 - Black and white line following using PD control
