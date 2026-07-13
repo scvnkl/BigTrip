@@ -9,7 +9,7 @@ The project was developed from scratch, including mechanical design, electronics
 ---
 
 ## Gallery
-| ![](Images/robot.jpg) |
+![](images/robot.jpg)
 
 
 # Features
